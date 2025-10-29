@@ -1,0 +1,13 @@
+;File with no errors.
+
+cmp A, #-3
+not ST.1
+.extern A
+clr r6
+C: rts
+lea ST.2, r0
+ dec r3
+get B
+ ST: .struct -5, "hello"
+ jsr C
+B: .string "x"

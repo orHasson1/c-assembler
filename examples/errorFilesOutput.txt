@@ -1,0 +1,89 @@
+
+Processed file: pass1Errors
+Executes Preprocessing
+Executes First Pass
+line 4: Error: Missing label name.
+line 5: Error: Label name is a reserved keyword.
+line 6: Error: Label name is a reserved keyword.
+line 7: Error: Label name is a reserved keyword.
+line 8: Error: The first character of the label name is non-alphabetic.
+line 9: Error: Too long label name.
+line 10: Error: Label name contains a non-alphanumeric character.
+line 11: Error: Missing space between tokens.
+line 16: Error: The given label is already defined.
+line 17: Error: The given label is already defined.
+line 18: Error: Multiple definition of a label as external.
+line 19: Error: The given label is already defined.
+line 22: Error: Too long line.
+line 25: Error: Invalid comma.
+line 26: Error: Invalid comma.
+line 27: Error: Invalid comma.
+line 28: Error: Invalid comma.
+line 29: Error: Invalid comma.
+line 30: Error: Invalid comma.
+line 31: Error: Invalid comma.
+line 32: Error: Invalid comma.
+line 33: Error: Missing comma.
+line 34: Error: Missing comma.
+line 35: Error: Missing comma.
+line 36: Error: Missing comma.
+line 37: Error: Missing comma.
+line 38: Error: Missing comma.
+line 39: Error: Multiple consecutive commas.
+line 40: Error: Multiple consecutive commas.
+line 41: Error: Multiple consecutive commas.
+line 44: Error: Missing quotation mark.
+line 45: Error: Missing quotation mark.
+line 46: Error: Missing quotation mark.
+line 49: Error: Invalid operation name.
+line 50: Error: Invalid operation name.
+line 51: Error: Invalid directive name.
+line 52: Error: Invalid directive name.
+line 55: Error: Multiple definition of a label as external.
+line 56: Error: Multiple definition of a label as external.
+line 57: Error: Extraneous text.
+line 58: Error: Extraneous text.
+line 59: Error: Extraneous text.
+line 60: Error: Extraneous text.
+line 61: Error: Extraneous text.
+line 62: Error: Extraneous text.
+line 63: Error: Extraneous text.
+line 66: Error: Too small value of integer.
+line 67: Error: Too small value of integer.
+line 68: Error: Too small value of integer.
+line 69: Error: Too large value of integer.
+line 70: Error: Too large value of integer.
+line 71: Error: Too large value of integer.
+line 72: Error: Illegal integer value.
+line 73: Error: Illegal integer value.
+line 74: Error: Illegal struct field.
+line 77: Error: Missing parameter/operand.
+line 78: Error: Missing parameter/operand.
+line 79: Error: Missing parameter/operand.
+line 80: Error: Missing parameter/operand.
+line 81: Error: Missing parameter/operand.
+line 82: Error: Missing parameter/operand.
+line 83: Error: Missing parameter/operand.
+line 84: Error: Missing parameter/operand.
+line 85: Error: Missing parameter/operand.
+line 86: Error: Missing parameter/operand.
+line 87: Error: Missing parameter/operand.
+line 90: Error: Illegal addressing mode of destination operand.
+line 91: Error: Illegal addressing mode of destination operand.
+line 92: Error: Illegal addressing mode of destination operand.
+line 93: Error: Invalid addressing mode of source operand.
+line 94: Error: Invalid addressing mode of source operand.
+
+Processed file: pass2Errors
+Executes Preprocessing
+Executes First Pass
+Executes Second Pass
+line 10: Error: Invalid comma.
+line 11: Error: Missing parameter/operand.
+line 12: Error: Extraneous text.
+line 15: Error: The symbol is already defined as entry.
+line 16: Error: The symbol is already defined as external.
+line 19: Error: The symbol wasn't found.
+line 20: Error: The symbol wasn't found.
+line 21: Error: The symbol wasn't found.
+line 22: Error: The symbol wasn't found.
